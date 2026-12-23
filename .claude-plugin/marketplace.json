@@ -1,0 +1,17 @@
+{
+  "name": "cronlink",
+  "description": "Which scheduled jobs has nothing ever scheduled?",
+  "owner": { "name": "varun642002" },
+  "plugins": [
+    {
+      "name": "cronlink",
+      "description": "Which scheduled jobs has nothing ever scheduled? A job that exists but is never called looks exactly like a working one, so this matches each job registered in code against whatever could trigger it.",
+      "version": "1.0.0",
+      "source": "./",
+      "license": "MIT",
+      "author": { "name": "Varun S.", "url": "https://github.com/varun642002" },
+      "homepage": "https://github.com/varun642002/cronlink",
+      "category": "deployment"
+    }
+  ]
+}

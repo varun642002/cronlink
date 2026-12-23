@@ -1,0 +1,17 @@
+{
+  "name": "@varun642002/cronlink",
+  "version": "1.0.0",
+  "description": "Which scheduled jobs has nothing ever scheduled? A job that exists but is never called looks exactly like a working one: built, tested, deployed, never run.",
+  "type": "module",
+  "license": "MIT",
+  "author": "varun642002",
+  "bin": { "cronlink": "bin/cronlink.mjs" },
+  "homepage": "https://github.com/varun642002/cronlink",
+  "repository": { "type": "git", "url": "https://github.com/varun642002/cronlink.git" },
+  "bugs": { "url": "https://github.com/varun642002/cronlink/issues" },
+  "engines": { "node": ">=18" },
+  "scripts": { "test": "node test/smoke.mjs" },
+  "keywords": ["claude", "claude-code", "cron", "scheduler", "jobs", "devops", "plugin"],
+  "files": ["bin", "lib", "skills", ".claude-plugin", "README.md", "LICENSE"],
+  "dependencies": {}
+}
